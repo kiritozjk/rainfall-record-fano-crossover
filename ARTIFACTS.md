@@ -1,6 +1,6 @@
 # Frozen v0.1 artifact registry
 
-Exact local manuscript, archive and code verified before upload. The ZIP includes the full LaTeX source, figure, manifest and checks. Internally reviewed, not peer reviewed. Tagged release and DOI pending.
+Exact local manuscript, archive and code verified before upload. The ZIP includes the full LaTeX source, figure, manifest and checks. Internally reviewed, not peer reviewed. Published v0.1 on 2026-12-01T02:55:40Z; version DOI 10.5281/zenodo.24704562; concept DOI 10.5281/zenodo.24704561.
 
 - main.pdf: 82388 bytes; SHA256 0f8dfa15e6d372305a5be8ddc968229a127c1beb223250f649a037c67f9848b5
 - B02_result_v0.1.zip: 96676 bytes; SHA256 bf29b48a8b6de60f8486e3af93ce5a4a63cc22772002053067a2227457c47fc8
@@ -15,3 +15,6 @@ Exact local manuscript, archive and code verified before upload. The ZIP include
 - CITATION.cff: 1059 bytes; SHA256 63abad422b27d91168361b49514cb1575fe2588b4016689df082b6cd99c48d3d
 - .zenodo.json: 1765 bytes; SHA256 49a573e35a6d0b553c0f362c7ebaace0bbb8dbda2d17e733e7cac4e4b8ba5efe
 - PRIOR_ART.md: 615 bytes; SHA256 be04aa5ea4e5d9c1cb5e1fd7d417f26214db877baf432bc79c502e73d7219328
+
+## Zenodo archive audit
+Actual record https://doi.org/10.5281/zenodo.24704562; outer ZIP 183357 bytes, MD5 ffe2c22069157a69973e8ac6725a1103 (matches displayed checksum), SHA256 693b782d342f1184d266c489a17b486d84ba5488229818d042b897bcd107c0b2. Actual downloaded public archive CRC passed; 14/14 member Git blob SHA1s match exact v0.1 tag 665a8865fcbf334d3b9d4d921e5956919581c805. The archived PDF and inner ZIP have their exact frozen SHA256. The independent headless Puppeteer public-record check returned HTTP 200 and verified DOI and checksum without foreground interaction. Post-release edits to main do not change the archived tag; the hashes above describe the frozen tag files.
