@@ -1,0 +1,24 @@
+{
+  "title": "A double-logarithmic crossover in rainfall record-count fluctuations under persistent wet-dry switching",
+  "creators": [
+    {
+      "name": "Zhang, Jingkun",
+      "orcid": "0009-0002-5055-2527",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>Exact record-count variance decomposition and asymptotic Fano-factor crossover for stationary two-state Markov wet/dry indicators and independent continuous wet amounts. For fixed a, F_n grows as q log n; for every feasible diverging a_n, F_n = 1 + q_n log n + o(1). The critical scale a_n = log log n + s yields 1 + (1-p)e^{-s}. A stationary nonergodic example shows the wet fraction and all-dry probability alone do not determine the asymptotics outside the Markov model. Exact rational finite-window verification; no empirical data or peer review; bounded prior-art screen.</p><p>Jingkun Zhang is the accountable human author. Astra supplied the initial construction and asymptotic predictions; ChatGPT rederived the proof, strengthened the general diverging-parameter theorem, produced the scope counterexample, exact verification and manuscript. AI collaborators are not scholarly authors.</p><p>Original scholarly text, figures and documentation: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original code: MIT (LICENSE-MIT.txt). Applies only to the extent of rights held; excludes third-party material. AI contributors Astra and ChatGPT are credited, not scholarly authors.\n</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "0.1",
+  "language": "eng",
+  "keywords": [
+    "rainfall",
+    "record statistics",
+    "Markov chain",
+    "Fano factor",
+    "triangular array",
+    "wet dry persistence"
+  ]
+}

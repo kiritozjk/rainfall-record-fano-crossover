@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the versioned research note and reproducibility package."
+title: "A double-logarithmic crossover in rainfall record-count fluctuations under persistent wet-dry switching"
+type: software
+version: "0.1"
+authors:
+  - given-names: Jingkun
+    family-names: Zhang
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0002-5055-2527"
+repository-code: "https://github.com/kiritozjk/rainfall-record-fano-crossover"
+abstract: "Exact record-count variance decomposition and asymptotic Fano-factor crossover for stationary two-state Markov wet/dry indicators and independent continuous wet amounts. For fixed a, F_n grows as q log n; for every feasible diverging a_n, F_n = 1 + q_n log n + o(1). The critical scale a_n = log log n + s yields 1 + (1-p)e^{-s}. A stationary nonergodic example shows the wet fraction and all-dry probability alone do not determine the asymptotics outside the Markov model. Exact rational finite-window verification; no empirical data or peer review; bounded prior-art screen."
